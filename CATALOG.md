@@ -1,0 +1,43 @@
+# 📚 Full Catalog — 38 Curated Sources
+
+Every source collected for the Free Tools Arsenal, with honest caveats. Rule: free only — no card, no top-up; check each license before monetized use.
+
+- 1. @0xclayo — 20 design repos (UI/motion/type/color/icons/3D)
+- 2. @himanshubuildss — 7 AI-design resources (scrolltide founder; partly paid)
+- 3. @0xnicc0 — 18 video-toolchain repos (Remotion, GSAP, Motion, Three.js, Whisper, HyperFrames, OpenCut, FFmpeg, Taste)
+- 4. @iskunzhenbai — 4 premium-website resources (21st.dev, scrolltide, land-book)
+- 5. @dariosolenne — 6 anti-generic design references (refero, reactbits, scrolltide, landingfolio, navbar/cta galleries)
+- 6. @0xrux — 14 animation repos (mostly truncated/404; use nicco's complete URLs)
+- 7. @codexneo4 — 13 AI-video-studio repos (Manim, MoviePy, Wan2.2, LosslessCut, Fish Speech, Chatterbox, AudioCraft + duplicates)
+- 8. @isagi1000x — MoneyPrinterTurbo (github.com/harry0703/MoneyPrinterTurbo), automated faceless short-video pipeline; promo claims unverified
+- 9. @nikosolenne — 20 repos for viral stickman/faceless animation (stickman skills/tools + Motion Canvas/Remotion/GSAP/Anime.js/Manim + Pencil2D/OpenToonz/Synfig + FFmpeg; frameweaver link 404)
+- 10. @Kira199601 — Motion Prompt (github.com/showheyohtaki/motion-prompt, gallery showheyohtaki.github.io/motion-prompt): 240+ cinematic camera moves with copy-ready prompts, installable as Muse Skill; post's GitHub link was truncated, repo found via owner profile
+- 11. @lwssfxhj — 13 repos to make Muse an "AI director" + orchestration prompt (near-duplicate of codexneo4's 13; new: WhisperX word-level subtitle timestamps; commenter tips ACE-Step, Rhubarb Lip Sync)
+- 12. @MarkBaii — 15-repo code-to-video ecosystem map (render engines/motion/post; new: Revideo, p5.js, auto-editor, faster-whisper, FFmpeg.wasm; star counts are author claims)
+- 13. google-gemini/gemini-api-cli — official experimental Gemini API CLI (image/video/tts/music/transcribe/managed agents from shell, embedded agent skill, Apache-2.0; media commands need paid API billing, Plus app quota is separate)
+- 14. @DLDX028 — RustXNG (github.com/RustXNG/RustXNG): Rust metasearch + clean page reader with built-in MCP, no API key, localhost/private; performance claims are author's, unverified
+- 15. @0xjackkk — 3 director skills for Muse Video 2: ViMax (HKUDS/ViMax, MIT, character continuity), Open Film Skills (62656456/ai-film-skills, Apache-2.0, cinematography modules), Story Studio (konlu/story-studio, CC BY-NC-SA non-commercial, topic→CapCut draft)
+- 16. @hervenivon — Scenario skills (scenario-labs/skills, MIT): 3D studio departments for coding agents (rigging/animation/modeling/look-dev/worlds/game export, local Blender/Unreal); generation needs Scenario MCP account/credits; author is co-founder
+- 17. @ggboy16888 — claude-animated-short-film (sonlovinbot-team, MIT, Vietnamese): Claude skill pipeline character lock→story bible→keyframes→mega prompts→video→VO→ffmpeg MP4, example "The Last Lantern"; relevant to Mochi episodes
+- 18. @AKhomssi — 16 repos tiered S–D for agent-as-3D-studio (Sculta, REA Video, Gamedev/Blender/Open 3D/Animation Skills, Meshy MCP, TRELLIS.2, UniRig, Model Viewer, etc.); no licenses/costs/hardware stated, check per repo
+- 19. @lwssfxhj — Muse Glimmer 1.5 30B open weights (huggingface.co/meta-models/Muse-Glimmer-1.5-30B, Apache-2.0, 1M context, multimodal); local LLM candidate but needs ~24/32GB hardware for 4-bit, not runnable on GT 730/no-GPU; benchmark claims vendor/author
+- 20. @atomic_chat_hq — Uncensored Muse Glimmer 1.5 30B GGUF quants (AtomicChat on Hugging Face + atomic.chat app, own-product promo); "16GB RAM" only for 2-3bit quants, refusal/quality claims author's own, still not runnable on current hardware
+- 21. @kaddisdeployed — 5 free AI tools for coding/agents: Muse Ember 1.1 free via OpenRouter, Groq, Google AI Studio, OpenCode, Solar Mini 4.5 via Nous; quotas/accounts unstated, "very free right now" may be temporary
+- 21b. Hugging Face Diffusers.js Space (huggingface.co/spaces/webgpu-kernels/diffusers.js, shared by wowo in Creator chat): diffusion models local in browser via WebGPU incl. Wan 2.1 1.3B text-to-video, no server/API key; ~6.7 GB download + local GPU, not viable on GT 730/no-GPU, wowo declined testing 2026-12-20; reference only
+- 22. RitOnchain/awesome-free-ai-apis — 89 free AI API providers catalog (32 permanent free, 29 renewable, 28 trials, 82 no-card); built (local) router with zero-billing allowlist + failover; live-tested 2026-12-20: Kilo anonymous works cost 0, BlockRun 429 capacity, OVH anon 429, Gemini saved key 401
+- 23. @awe0_io — 8 text-motion libraries (GSAP, React Bits, Magic UI, Motion Primitives, Animate UI, Cult UI, Splitting, Typed.js); free cores, Pro upsells skip; ⚠️ Typed.js GPL-3.0 commercial paid license, avoid for monetized work
+- 24. @0xCarrera — 21 repos Codex-as-motion-studio (Codex CLI/Plugins, OpenAI Skills, Taste, Open Design, HyperFrames, Remotion, REA Video, OpenMontage, ComfyUI, Three.js, Blender MCP/Skills, Sculta, Spark, C++ 3D Styles, Motion, GSAP, Motion Design Skill, Motion Skills, Manim); Codex access cost unstated, check licenses/GPU per repo
+- 25. @ahmedscen — AI design stack (sceneai.art prompts/gradients/backgrounds, AI Studio, Nano Banana 3, Claude Code, MAGI 2/Higgsfield); ⚠️ mostly PAID + author's own product promo, low priority under free-only rule
+- 26. @eluchocha — 15 animation-pipeline repos (line-art-animation, Sakuga VFX, Rough.js, Motion Canvas, scarlet, video-use, Real-ESRGAN, Three.js, Blender MCP, MengTo Skills, Impeccable, Hallmark, HyperFrames, Remotion, FFmpeg); repos mostly MIT/free local, agent tokens/ElevenLabs/HeyGen Studio not free
+- 27. @0xPromptz — 18 entries/15 repos Codex video-editor stack (Codex/Plugins incl. Game Studio/Higgsfield/ChatCut, HyperFrames, Taste, Motion Library Skill, Remotion+Skills, glTF-Transform, huashu-motion, Open 3D Skills, motion-design, Blender MCP, Motion Canvas, Sculta, Three.js); ⚠️ Codex needs paid plan/API, Higgsfield/ChatCut credits
+- 28. @dawei38 — 6 Muse-expansion repos, all MIT (muse-xkit X reader no-login, Agent Reach multi-platform CLI, muse-active-learning, muse-video-prompt-skill, awesome-muse-skills catalog 3,461, muse-skill-manager); cores free, watch proxy/cookie/API legs; author's daily-5-proposals routine
+- 29. @amananimates — 6 anti-generic design sites (scrolltide components/main/shaders, navbar.gallery, Lucide, Refero Styles); ⚠️ author scrolltide co-founder, half paid promo, claims inflated; free-safe Lucide/navbar.gallery
+- 30. LiveTerminal free VPS — Mini 2 vCPU/4GB/15GB free 12 months (trial before 1 Jan 2027), no card, email + KYC ID/selfie, code WINTER2026 via support chat; active use only, $4.99/mo after
+- 31. @lwssfxhj — 10 video-editor repos (video-use, HyperFrames, AutoCut, Auto-Editor, Whisper, agent-caption, VideoLingo, pyVideoTrans, Remotion Skills, ffmpeg-skill) + freelance clipping idea ($10/video illustration); licenses verified 2026-12-21: video-use/agent-caption/Whisper/ffmpeg-skill MIT, HyperFrames/AutoCut/VideoLingo Apache-2.0, Auto-Editor Unlicense, pyVideoTrans GPL-3.0 (avoid monetized), Remotion Skills no LICENSE file (Remotion terms); VideoLingo/pyVideoTrans dubbing may need LLM/TTS APIs
+- 32. @Jonnyhlkw — 12 official OpenAI skills into Muse (skill-creator, game-studio, imagegen, hatch-pet, playwright, chatgpt-apps, jupyter-notebook, define-goal, security-best-practices, security-threat-model, openai-docs, screenshot) from openai/skills + openai/plugins; imagegen/chatgpt-apps need OpenAI credits, adapt Codex parts
+- 33. @irukamuse — 6 Muse extensions (Parallel MCP free-basic search, Scrapling BSD-3, Concat AGPL video editor, UI/UX Pro Max MIT, Grok X Search ⚠️ paid subscription/API, Nuwa MIT thinker-distillation)
+- 34. @27_bishal — Muse Glimmer 1.5 30B Uncensored GGUF (aimlapi); 8GB claim only 2-bit 7.96GB file, Q4_K_M 16.94GB; Apache-2.0, overlaps 19/20, not viable on current hardware
+- 35. @Jamesmv49 — Lightning AI Studio free cloud CPU 4c/16GB no card (platform.lightning.ai); quota/idle/24-7/ToS unknown, candidate FLOP host only if CPU suffices
+- 36. @Muse — official Muse Image 2 & Video 2 launch (idea→image→motion+sound, scene-by-scene); native generation route, check in-product quota
+- 37. @okapi_fukugyo — 18 free repos Muse motion studio; mostly overlaps, new: Superpowers, cinetic, React Three Fiber, EffectCraft, LottieFiles Motion Design Skill; video-use transcription needs ElevenLabs key
+- 38. @2363yzzy — 8 GitHub side-hustle research repos (ai-money-maker-handbook, awesome, remote-job, TelegramGroup, public-datasets, goofish-monitor, n8n, systematic-trading); idea-mining only, author admits fit/luck varies

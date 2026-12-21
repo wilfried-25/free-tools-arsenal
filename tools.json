@@ -1,0 +1,778 @@
+{
+  "name": "free-tools-arsenal",
+  "curated_by": "wowo-studio",
+  "rule": "free only - no card, no top-up, check license before monetized use",
+  "count": 154,
+  "tools": [
+    {
+      "name": "manim",
+      "repo": "3b1b/manim",
+      "url": "https://github.com/3b1b/manim"
+    },
+    {
+      "name": "ai-film-skills",
+      "repo": "62656456/ai-film-skills",
+      "url": "https://github.com/62656456/ai-film-skills"
+    },
+    {
+      "name": "TelegramGroup",
+      "repo": "AZeC4/TelegramGroup",
+      "url": "https://github.com/AZeC4/TelegramGroup"
+    },
+    {
+      "name": "ComfyUI",
+      "repo": "Comfy-Org/ComfyUI",
+      "url": "https://github.com/Comfy-Org/ComfyUI"
+    },
+    {
+      "name": "Scrapling",
+      "repo": "D4Vinci/Scrapling",
+      "url": "https://github.com/D4Vinci/Scrapling"
+    },
+    {
+      "name": "canvas-ui",
+      "repo": "DavidHDev/canvas-ui",
+      "url": "https://github.com/DavidHDev/canvas-ui"
+    },
+    {
+      "name": "react-bits",
+      "repo": "DavidHDev/react-bits",
+      "url": "https://github.com/DavidHDev/react-bits"
+    },
+    {
+      "name": "FFmpeg",
+      "repo": "FFmpeg/FFmpeg",
+      "url": "https://github.com/FFmpeg/FFmpeg"
+    },
+    {
+      "name": "scarlet",
+      "repo": "Forward-Future/scarlet",
+      "url": "https://github.com/Forward-Future/scarlet"
+    },
+    {
+      "name": "ViMax",
+      "repo": "HKUDS/ViMax",
+      "url": "https://github.com/HKUDS/ViMax"
+    },
+    {
+      "name": "CozyClay",
+      "repo": "HaD0Yun/CozyClay",
+      "url": "https://github.com/HaD0Yun/CozyClay"
+    },
+    {
+      "name": "VideoLingo",
+      "repo": "Huanshere/VideoLingo",
+      "url": "https://github.com/Huanshere/VideoLingo"
+    },
+    {
+      "name": "line-art-animation",
+      "repo": "JDhruv14/line-art-animation",
+      "url": "https://github.com/JDhruv14/line-art-animation"
+    },
+    {
+      "name": "muse-xkit",
+      "repo": "Jonnyhlkw/muse-xkit",
+      "url": "https://github.com/Jonnyhlkw/muse-xkit"
+    },
+    {
+      "name": "rea-video",
+      "repo": "JuneYaooo/rea-video",
+      "url": "https://github.com/JuneYaooo/rea-video"
+    },
+    {
+      "name": "cinetic",
+      "repo": "Leonxlnx/cinetic",
+      "url": "https://github.com/Leonxlnx/cinetic"
+    },
+    {
+      "name": "taste-skill",
+      "repo": "Leonxlnx/taste-skill",
+      "url": "https://github.com/Leonxlnx/taste-skill"
+    },
+    {
+      "name": "motion-design-skill",
+      "repo": "LottieFiles/motion-design-skill",
+      "url": "https://github.com/LottieFiles/motion-design-skill"
+    },
+    {
+      "name": "manim",
+      "repo": "ManimCommunity/manim",
+      "url": "https://github.com/ManimCommunity/manim"
+    },
+    {
+      "name": "Skills",
+      "repo": "MengTo/Skills",
+      "url": "https://github.com/MengTo/Skills"
+    },
+    {
+      "name": "threeui",
+      "repo": "MengTo/threeui",
+      "url": "https://github.com/MengTo/threeui"
+    },
+    {
+      "name": "open-3d-skills",
+      "repo": "Moh4696/open-3d-skills",
+      "url": "https://github.com/Moh4696/open-3d-skills"
+    },
+    {
+      "name": "SAM-Stickman-Animation-Maker",
+      "repo": "MvRicciutelli/SAM-Stickman-Animation-Maker",
+      "url": "https://github.com/MvRicciutelli/SAM-Stickman-Animation-Maker"
+    },
+    {
+      "name": "frameweaver",
+      "repo": "MvRicciutelli/frameweaver",
+      "url": "https://github.com/MvRicciutelli/frameweaver"
+    },
+    {
+      "name": "hallmark",
+      "repo": "Nutlope/hallmark",
+      "url": "https://github.com/Nutlope/hallmark"
+    },
+    {
+      "name": "OpenCut",
+      "repo": "OpenCut-app/OpenCut",
+      "url": "https://github.com/OpenCut-app/OpenCut"
+    },
+    {
+      "name": "OpenMontage",
+      "repo": "OpenMontageInc/OpenMontage",
+      "url": "https://github.com/OpenMontageInc/OpenMontage"
+    },
+    {
+      "name": "Agent-Reach",
+      "repo": "Panniantong/Agent-Reach",
+      "url": "https://github.com/Panniantong/Agent-Reach"
+    },
+    {
+      "name": "app-store-screenshots",
+      "repo": "ParthJadhav/app-store-screenshots",
+      "url": "https://github.com/ParthJadhav/app-store-screenshots"
+    },
+    {
+      "name": "awesome-free-ai-apis",
+      "repo": "RitOnchain/awesome-free-ai-apis",
+      "url": "https://github.com/RitOnchain/awesome-free-ai-apis"
+    },
+    {
+      "name": "RustXNG",
+      "repo": "RustXNG/RustXNG",
+      "url": "https://github.com/RustXNG/RustXNG"
+    },
+    {
+      "name": "faster-whisper",
+      "repo": "SYSTRAN/faster-whisper",
+      "url": "https://github.com/SYSTRAN/faster-whisper"
+    },
+    {
+      "name": "Tone.js",
+      "repo": "Tonejs/Tone.js",
+      "url": "https://github.com/Tonejs/Tone.js"
+    },
+    {
+      "name": "awesome-astra-prompts",
+      "repo": "TripoGrowthLab/awesome-astra-prompts",
+      "url": "https://github.com/TripoGrowthLab/awesome-astra-prompts"
+    },
+    {
+      "name": "ai-goofish-monitor",
+      "repo": "Usagi-org/ai-goofish-monitor",
+      "url": "https://github.com/Usagi-org/ai-goofish-monitor"
+    },
+    {
+      "name": "UniRig",
+      "repo": "VAST-AI-Research/UniRig",
+      "url": "https://github.com/VAST-AI-Research/UniRig"
+    },
+    {
+      "name": "Wan2.2",
+      "repo": "Wan-Video/Wan2.2",
+      "url": "https://github.com/Wan-Video/Wan2.2"
+    },
+    {
+      "name": "auto-editor",
+      "repo": "WyattBlue/auto-editor",
+      "url": "https://github.com/WyattBlue/auto-editor"
+    },
+    {
+      "name": "huocairen-skill",
+      "repo": "XQMecho/huocairen-skill",
+      "url": "https://github.com/XQMecho/huocairen-skill"
+    },
+    {
+      "name": "ai-money-maker-handbook",
+      "repo": "XiaomingX/ai-money-maker-handbook",
+      "url": "https://github.com/XiaomingX/ai-money-maker-handbook"
+    },
+    {
+      "name": "moviepy",
+      "repo": "Zulko/moviepy",
+      "url": "https://github.com/Zulko/moviepy"
+    },
+    {
+      "name": "agent-caption",
+      "repo": "ahkamboh/agent-caption",
+      "url": "https://github.com/ahkamboh/agent-caption"
+    },
+    {
+      "name": "blender-mcp",
+      "repo": "ahujasid/blender-mcp",
+      "url": "https://github.com/ahujasid/blender-mcp"
+    },
+    {
+      "name": "mcp-for-blender",
+      "repo": "ahujasid/mcp-for-blender",
+      "url": "https://github.com/ahujasid/mcp-for-blender"
+    },
+    {
+      "name": "awesome-muse-skills",
+      "repo": "aicodedecode/awesome-muse-skills",
+      "url": "https://github.com/aicodedecode/awesome-muse-skills"
+    },
+    {
+      "name": "lottie-web",
+      "repo": "airbnb/lottie-web",
+      "url": "https://github.com/airbnb/lottie-web"
+    },
+    {
+      "name": "huashu-motion",
+      "repo": "alchaincyf/huashu-motion",
+      "url": "https://github.com/alchaincyf/huashu-motion"
+    },
+    {
+      "name": "nuwa-skill",
+      "repo": "alchaincyf/nuwa-skill",
+      "url": "https://github.com/alchaincyf/nuwa-skill"
+    },
+    {
+      "name": "ldraw-nova",
+      "repo": "anteloc/ldraw-nova",
+      "url": "https://github.com/anteloc/ldraw-nova"
+    },
+    {
+      "name": "blender-skills",
+      "repo": "arjun988/blender-skills",
+      "url": "https://github.com/arjun988/blender-skills"
+    },
+    {
+      "name": "claude-animation-skills",
+      "repo": "artemnovitckii/claude-animation-skills",
+      "url": "https://github.com/artemnovitckii/claude-animation-skills"
+    },
+    {
+      "name": "Stickman-Studio",
+      "repo": "atharv01h/Stickman-Studio",
+      "url": "https://github.com/atharv01h/Stickman-Studio"
+    },
+    {
+      "name": "awesome-public-datasets",
+      "repo": "awesomedata/awesome-public-datasets",
+      "url": "https://github.com/awesomedata/awesome-public-datasets"
+    },
+    {
+      "name": "FigmaToCode",
+      "repo": "bernaferrari/FigmaToCode",
+      "url": "https://github.com/bernaferrari/FigmaToCode"
+    },
+    {
+      "name": "stick",
+      "repo": "blixvip/stick",
+      "url": "https://github.com/blixvip/stick"
+    },
+    {
+      "name": "video-use",
+      "repo": "browser-use/video-use",
+      "url": "https://github.com/browser-use/video-use"
+    },
+    {
+      "name": "animate",
+      "repo": "cth9191/animate",
+      "url": "https://github.com/cth9191/animate"
+    },
+    {
+      "name": "motion-design",
+      "repo": "cth9191/motion-design",
+      "url": "https://github.com/cth9191/motion-design"
+    },
+    {
+      "name": "glTF-Transform",
+      "repo": "donmccurdy/glTF-Transform",
+      "url": "https://github.com/donmccurdy/glTF-Transform"
+    },
+    {
+      "name": "stickman-video-director",
+      "repo": "doorlessai/stickman-video-director",
+      "url": "https://github.com/doorlessai/stickman-video-director"
+    },
+    {
+      "name": "smoothui",
+      "repo": "educlopez/smoothui",
+      "url": "https://github.com/educlopez/smoothui"
+    },
+    {
+      "name": "excalidraw",
+      "repo": "excalidraw/excalidraw",
+      "url": "https://github.com/excalidraw/excalidraw"
+    },
+    {
+      "name": "audiocraft",
+      "repo": "facebookresearch/audiocraft",
+      "url": "https://github.com/facebookresearch/audiocraft"
+    },
+    {
+      "name": "ffmpeg.wasm",
+      "repo": "ffmpegwasm/ffmpeg.wasm",
+      "url": "https://github.com/ffmpegwasm/ffmpeg.wasm"
+    },
+    {
+      "name": "StykAnimate-App",
+      "repo": "filippocalippo/StykAnimate-App",
+      "url": "https://github.com/filippocalippo/StykAnimate-App"
+    },
+    {
+      "name": "sakuga-vfx",
+      "repo": "finktheartist/sakuga-vfx",
+      "url": "https://github.com/finktheartist/sakuga-vfx"
+    },
+    {
+      "name": "fish-speech",
+      "repo": "fishaudio/fish-speech",
+      "url": "https://github.com/fishaudio/fish-speech"
+    },
+    {
+      "name": "ola",
+      "repo": "franciscop/ola",
+      "url": "https://github.com/franciscop/ola"
+    },
+    {
+      "name": "awesome-gamedev-agent-skills",
+      "repo": "gamedev-skills/awesome-gamedev-agent-skills",
+      "url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills"
+    },
+    {
+      "name": "mona-sans",
+      "repo": "github/mona-sans",
+      "url": "https://github.com/github/mona-sans"
+    },
+    {
+      "name": "gemini-api-cli",
+      "repo": "google-gemini/gemini-api-cli",
+      "url": "https://github.com/google-gemini/gemini-api-cli"
+    },
+    {
+      "name": "model-viewer",
+      "repo": "google/model-viewer",
+      "url": "https://github.com/google/model-viewer"
+    },
+    {
+      "name": "GSAP",
+      "repo": "greensock/GSAP",
+      "url": "https://github.com/greensock/GSAP"
+    },
+    {
+      "name": "morphicons",
+      "repo": "guillermolg00/morphicons",
+      "url": "https://github.com/guillermolg00/morphicons"
+    },
+    {
+      "name": "MoneyPrinterTurbo",
+      "repo": "harry0703/MoneyPrinterTurbo",
+      "url": "https://github.com/harry0703/MoneyPrinterTurbo"
+    },
+    {
+      "name": "hyperframes",
+      "repo": "heygen-com/hyperframes",
+      "url": "https://github.com/heygen-com/hyperframes"
+    },
+    {
+      "name": "godogen",
+      "repo": "htdt/godogen",
+      "url": "https://github.com/htdt/godogen"
+    },
+    {
+      "name": "free_stick_man_video_skill",
+      "repo": "i-amraj/free_stick_man_video_skill",
+      "url": "https://github.com/i-amraj/free_stick_man_video_skill"
+    },
+    {
+      "name": "motion-design-skills",
+      "repo": "iart-ai/motion-design-skills",
+      "url": "https://github.com/iart-ai/motion-design-skills"
+    },
+    {
+      "name": "motion-skills",
+      "repo": "iart-ai/motion-skills",
+      "url": "https://github.com/iart-ai/motion-skills"
+    },
+    {
+      "name": "motion-primitives",
+      "repo": "ibelick/motion-primitives",
+      "url": "https://github.com/ibelick/motion-primitives"
+    },
+    {
+      "name": "animate-ui",
+      "repo": "imskyleen/animate-ui",
+      "url": "https://github.com/imskyleen/animate-ui"
+    },
+    {
+      "name": "pyvideotrans",
+      "repo": "jianchang512/pyvideotrans",
+      "url": "https://github.com/jianchang512/pyvideotrans"
+    },
+    {
+      "name": "two.js",
+      "repo": "jonobr1/two.js",
+      "url": "https://github.com/jonobr1/two.js"
+    },
+    {
+      "name": "Concat",
+      "repo": "jub0t/Concat",
+      "url": "https://github.com/jub0t/Concat"
+    },
+    {
+      "name": "anime",
+      "repo": "juliangarnier/anime",
+      "url": "https://github.com/juliangarnier/anime"
+    },
+    {
+      "name": "ffmpeg-skill",
+      "repo": "kajisho5/ffmpeg-skill",
+      "url": "https://github.com/kajisho5/ffmpeg-skill"
+    },
+    {
+      "name": "flexoki",
+      "repo": "kepano/flexoki",
+      "url": "https://github.com/kepano/flexoki"
+    },
+    {
+      "name": "muse-grok-x-search",
+      "repo": "kgmkm/muse-grok-x-search",
+      "url": "https://github.com/kgmkm/muse-grok-x-search"
+    },
+    {
+      "name": "story-studio",
+      "repo": "konlu/story-studio",
+      "url": "https://github.com/konlu/story-studio"
+    },
+    {
+      "name": "konva",
+      "repo": "konvajs/konva",
+      "url": "https://github.com/konvajs/konva"
+    },
+    {
+      "name": "stickman-skill",
+      "repo": "krishnagoswami52/stickman-skill",
+      "url": "https://github.com/krishnagoswami52/stickman-skill"
+    },
+    {
+      "name": "awesome-remote-job",
+      "repo": "lukasz-madon/awesome-remote-job",
+      "url": "https://github.com/lukasz-madon/awesome-remote-job"
+    },
+    {
+      "name": "lume",
+      "repo": "lume/lume",
+      "url": "https://github.com/lume/lume"
+    },
+    {
+      "name": "whisperX",
+      "repo": "m-bain/whisperX",
+      "url": "https://github.com/m-bain/whisperX"
+    },
+    {
+      "name": "magicui",
+      "repo": "magicuidesign/magicui",
+      "url": "https://github.com/magicuidesign/magicui"
+    },
+    {
+      "name": "procedural-animals",
+      "repo": "majidmanzarpou/procedural-animals",
+      "url": "https://github.com/majidmanzarpou/procedural-animals"
+    },
+    {
+      "name": "muse-video-prompt-skill",
+      "repo": "masonmosen/muse-video-prompt-skill",
+      "url": "https://github.com/masonmosen/muse-video-prompt-skill"
+    },
+    {
+      "name": "typed.js",
+      "repo": "mattboldt/typed.js",
+      "url": "https://github.com/mattboldt/typed.js"
+    },
+    {
+      "name": "gifenc",
+      "repo": "mattdesl/gifenc",
+      "url": "https://github.com/mattdesl/gifenc"
+    },
+    {
+      "name": "pattern-craft",
+      "repo": "megh-bari/pattern-craft",
+      "url": "https://github.com/megh-bari/pattern-craft"
+    },
+    {
+      "name": "meshy-mcp",
+      "repo": "meshy-dev/meshy-mcp",
+      "url": "https://github.com/meshy-dev/meshy-mcp"
+    },
+    {
+      "name": "TRELLIS.2",
+      "repo": "microsoft/TRELLIS.2",
+      "url": "https://github.com/microsoft/TRELLIS.2"
+    },
+    {
+      "name": "fluentui-emoji",
+      "repo": "microsoft/fluentui-emoji",
+      "url": "https://github.com/microsoft/fluentui-emoji"
+    },
+    {
+      "name": "revideo",
+      "repo": "midrender/revideo",
+      "url": "https://github.com/midrender/revideo"
+    },
+    {
+      "name": "lossless-cut",
+      "repo": "mifi/lossless-cut",
+      "url": "https://github.com/mifi/lossless-cut"
+    },
+    {
+      "name": "autocut",
+      "repo": "mli/autocut",
+      "url": "https://github.com/mli/autocut"
+    },
+    {
+      "name": "motion-canvas",
+      "repo": "motion-canvas/motion-canvas",
+      "url": "https://github.com/motion-canvas/motion-canvas"
+    },
+    {
+      "name": "motion",
+      "repo": "motiondivision/motion",
+      "url": "https://github.com/motiondivision/motion"
+    },
+    {
+      "name": "three.js",
+      "repo": "mrdoob/three.js",
+      "url": "https://github.com/mrdoob/three.js"
+    },
+    {
+      "name": "n8n",
+      "repo": "n8n-io/n8n",
+      "url": "https://github.com/n8n-io/n8n"
+    },
+    {
+      "name": "scroll-craft",
+      "repo": "nateherkai/scroll-craft",
+      "url": "https://github.com/nateherkai/scroll-craft"
+    },
+    {
+      "name": "ui-ux-pro-max-skill",
+      "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill"
+    },
+    {
+      "name": "motion-anything",
+      "repo": "nexu-io/motion-anything",
+      "url": "https://github.com/nexu-io/motion-anything"
+    },
+    {
+      "name": "open-design",
+      "repo": "nexu-io/open-design",
+      "url": "https://github.com/nexu-io/open-design"
+    },
+    {
+      "name": "cult-ui",
+      "repo": "nolly-studio/cult-ui",
+      "url": "https://github.com/nolly-studio/cult-ui"
+    },
+    {
+      "name": "superpowers",
+      "repo": "obra/superpowers",
+      "url": "https://github.com/obra/superpowers"
+    },
+    {
+      "name": "codex",
+      "repo": "openai/codex",
+      "url": "https://github.com/openai/codex"
+    },
+    {
+      "name": "plugins",
+      "repo": "openai/plugins",
+      "url": "https://github.com/openai/plugins"
+    },
+    {
+      "name": "skills",
+      "repo": "openai/skills",
+      "url": "https://github.com/openai/skills"
+    },
+    {
+      "name": "whisper",
+      "repo": "openai/whisper",
+      "url": "https://github.com/openai/whisper"
+    },
+    {
+      "name": "opentoonz",
+      "repo": "opentoonz/opentoonz",
+      "url": "https://github.com/opentoonz/opentoonz"
+    },
+    {
+      "name": "awesome-systematic-trading",
+      "repo": "paperswithbacktest/awesome-systematic-trading",
+      "url": "https://github.com/paperswithbacktest/awesome-systematic-trading"
+    },
+    {
+      "name": "impeccable",
+      "repo": "pbakaus/impeccable",
+      "url": "https://github.com/pbakaus/impeccable"
+    },
+    {
+      "name": "pencil",
+      "repo": "pencil2d/pencil",
+      "url": "https://github.com/pencil2d/pencil"
+    },
+    {
+      "name": "cpp-3d-styles",
+      "repo": "petergpt/cpp-3d-styles",
+      "url": "https://github.com/petergpt/cpp-3d-styles"
+    },
+    {
+      "name": "postprocessing",
+      "repo": "pmndrs/postprocessing",
+      "url": "https://github.com/pmndrs/postprocessing"
+    },
+    {
+      "name": "react-three-fiber",
+      "repo": "pmndrs/react-three-fiber",
+      "url": "https://github.com/pmndrs/react-three-fiber"
+    },
+    {
+      "name": "p5.js",
+      "repo": "processing/p5.js",
+      "url": "https://github.com/processing/p5.js"
+    },
+    {
+      "name": "departure-mono",
+      "repo": "rektdeckard/departure-mono",
+      "url": "https://github.com/rektdeckard/departure-mono"
+    },
+    {
+      "name": "remotion",
+      "repo": "remotion-dev/remotion",
+      "url": "https://github.com/remotion-dev/remotion"
+    },
+    {
+      "name": "skills",
+      "repo": "remotion-dev/skills",
+      "url": "https://github.com/remotion-dev/skills"
+    },
+    {
+      "name": "chatterbox",
+      "repo": "resemble-ai/chatterbox",
+      "url": "https://github.com/resemble-ai/chatterbox"
+    },
+    {
+      "name": "motion-library-skill",
+      "repo": "ronkenx9/motion-library-skill",
+      "url": "https://github.com/ronkenx9/motion-library-skill"
+    },
+    {
+      "name": "rough",
+      "repo": "rough-stuff/rough",
+      "url": "https://github.com/rough-stuff/rough"
+    },
+    {
+      "name": "spectral.js",
+      "repo": "rvanwijnen/spectral.js",
+      "url": "https://github.com/rvanwijnen/spectral.js"
+    },
+    {
+      "name": "skills",
+      "repo": "scenario-labs/skills",
+      "url": "https://github.com/scenario-labs/skills"
+    },
+    {
+      "name": "motion-prompt",
+      "repo": "showheyohtaki/motion-prompt",
+      "url": "https://github.com/showheyohtaki/motion-prompt"
+    },
+    {
+      "name": "Splitting",
+      "repo": "shshaw/Splitting",
+      "url": "https://github.com/shshaw/Splitting"
+    },
+    {
+      "name": "muse-active-learning",
+      "repo": "shuo4476-ship-it/muse-active-learning",
+      "url": "https://github.com/shuo4476-ship-it/muse-active-learning"
+    },
+    {
+      "name": "awesome",
+      "repo": "sindresorhus/awesome",
+      "url": "https://github.com/sindresorhus/awesome"
+    },
+    {
+      "name": "claude-animated-short-film",
+      "repo": "sonlovinbot-team/claude-animated-short-film",
+      "url": "https://github.com/sonlovinbot-team/claude-animated-short-film"
+    },
+    {
+      "name": "spark",
+      "repo": "sparkjsdev/spark",
+      "url": "https://github.com/sparkjsdev/spark"
+    },
+    {
+      "name": "effectcraft",
+      "repo": "storytold/effectcraft",
+      "url": "https://github.com/storytold/effectcraft"
+    },
+    {
+      "name": "maple-font",
+      "repo": "subframe7536/maple-font",
+      "url": "https://github.com/subframe7536/maple-font"
+    },
+    {
+      "name": "superdesign",
+      "repo": "superdesigndev/superdesign",
+      "url": "https://github.com/superdesigndev/superdesign"
+    },
+    {
+      "name": "synfig",
+      "repo": "synfig/synfig",
+      "url": "https://github.com/synfig/synfig"
+    },
+    {
+      "name": "Stickman-Video",
+      "repo": "tahiep2012/Stickman-Video",
+      "url": "https://github.com/tahiep2012/Stickman-Video"
+    },
+    {
+      "name": "uilayouts",
+      "repo": "ui-layouts/uilayouts",
+      "url": "https://github.com/ui-layouts/uilayouts"
+    },
+    {
+      "name": "3dviz-pro-max",
+      "repo": "viettranx/3dviz-pro-max",
+      "url": "https://github.com/viettranx/3dviz-pro-max"
+    },
+    {
+      "name": "Stickmen",
+      "repo": "white-shadow-hash/Stickmen",
+      "url": "https://github.com/white-shadow-hash/Stickmen"
+    },
+    {
+      "name": "sculta",
+      "repo": "wrong-nebula/sculta",
+      "url": "https://github.com/wrong-nebula/sculta"
+    },
+    {
+      "name": "Real-ESRGAN",
+      "repo": "xinntao/Real-ESRGAN",
+      "url": "https://github.com/xinntao/Real-ESRGAN"
+    },
+    {
+      "name": "muse-skill-manager",
+      "repo": "zhenbai123/muse-skill-manager",
+      "url": "https://github.com/zhenbai123/muse-skill-manager"
+    }
+  ]
+}
