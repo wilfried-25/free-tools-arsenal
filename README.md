@@ -81,7 +81,7 @@ Free-looking tools with strings attached — verified during curation:
 - **pyVideoTrans** — GPL-3.0.
 - **Scrolltide / SceneAI / Higgsfield-style stacks** — mostly paid upsells and founder promos.
 - **Codex-based stacks** — repos are free, but Codex access itself needs a paid plan/API.
-- **Big local models** (30B class) — "free" weights that need 24–32 GB hardware are not free on a GT 730.
+- **Big local models** (30B class) — "free" weights that need 24–32 GB hardware are not practical on low-end hardware.
 
 ## 📚 Full Catalog
 
