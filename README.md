@@ -4,7 +4,7 @@ A curated arsenal of **free** AI, video, design and coding tools — collected f
 
 > **Free only.** No card, no top-up, no paid credits. If a tool needs billing to work, it's marked ⚠️ or left out. Always re-check the license before monetized use.
 
-Curated by [wowo-studio](https://github.com/wowo-studio) for building videos, websites and agents on a $0 budget.
+Curated by [wilfried-25](https://github.com/wilfried-25) for building videos, websites and agents on a $0 budget.
 
 ## Contents
 
